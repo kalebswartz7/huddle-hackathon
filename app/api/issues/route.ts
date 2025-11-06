@@ -28,10 +28,12 @@ export interface Issue {
   status: "open" | "in-progress" | "resolved";
   createdAt: string;
   updatedAt: string;
+  resolutionReason?: string;
+  resolutionDetails?: string;
 }
 
-// In-memory data store
-let issues: Issue[] = [];
+// In-memory data store (exported so it can be accessed by child routes)
+export let issues: Issue[] = [];
 
 // Helper function to validate bearer token
 function validateToken(request: NextRequest): boolean {

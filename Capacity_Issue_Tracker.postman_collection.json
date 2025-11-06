@@ -1,0 +1,427 @@
+{
+  "info": {
+    "name": "Capacity Issue Tracker API",
+    "description": "API endpoints for the Huddle Capacity Issue Tracker",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "huddle-hackathon-2025-secret-token",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Get All Issues",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Retrieve all capacity issues from the system"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Concierge",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Concierge Service Overload\",\n  \"description\": \"High volume of concurrent requests causing delays\",\n  \"category\": \"concierge\",\n  \"severity\": \"high\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Concierge service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - SMS",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"SMS Delivery Delays\",\n  \"description\": \"Messages taking longer than 30 seconds to deliver\",\n  \"category\": \"sms\",\n  \"severity\": \"critical\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the SMS service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Voice",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Voice Call Quality Issues\",\n  \"description\": \"Users reporting dropped calls and poor audio quality\",\n  \"category\": \"voice\",\n  \"severity\": \"high\",\n  \"status\": \"in-progress\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Voice service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Helpdesk",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Helpdesk Ticket Queue Backlog\",\n  \"description\": \"Ticket queue has grown to 500+ pending items\",\n  \"category\": \"helpdesk\",\n  \"severity\": \"medium\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Helpdesk service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - LiveChat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"LiveChat Connection Timeouts\",\n  \"description\": \"Users experiencing frequent connection drops\",\n  \"category\": \"livechat\",\n  \"severity\": \"high\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the LiveChat service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - CRM",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"CRM Sync Failures\",\n  \"description\": \"Customer data not syncing properly with external systems\",\n  \"category\": \"crm\",\n  \"severity\": \"medium\",\n  \"status\": \"in-progress\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the CRM service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Knowledge Base",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Knowledge Base Search Performance\",\n  \"description\": \"Search queries taking over 10 seconds to return results\",\n  \"category\": \"knowledge-base\",\n  \"severity\": \"medium\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Knowledge Base service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Articles",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Articles Loading Slowly\",\n  \"description\": \"Article pages taking over 5 seconds to load\",\n  \"category\": \"articles\",\n  \"severity\": \"low\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Articles service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Answer Engine",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Answer Engine Response Time Degradation\",\n  \"description\": \"AI response times increased from 2s to 15s average\",\n  \"category\": \"answer-engine\",\n  \"severity\": \"critical\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Answer Engine service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Dev Platform",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Dev Platform API Rate Limits\",\n  \"description\": \"Developers hitting rate limits during peak hours\",\n  \"category\": \"dev-platform\",\n  \"severity\": \"high\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Dev Platform service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - CapacityDB",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"CapacityDB Query Timeout\",\n  \"description\": \"Complex queries exceeding 5 second threshold\",\n  \"category\": \"capacitydb\",\n  \"severity\": \"critical\",\n  \"status\": \"in-progress\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the CapacityDB service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Automations",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Automation Workflows Failing\",\n  \"description\": \"20% of automation workflows failing to complete\",\n  \"category\": \"automations\",\n  \"severity\": \"high\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Automations service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Workflows",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Workflow Execution Queue Backup\",\n  \"description\": \"Workflow queue has grown to 2000+ pending executions\",\n  \"category\": \"workflows\",\n  \"severity\": \"medium\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Workflows service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Intelligent Document Processing",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Document Processing Queue Backlog\",\n  \"description\": \"Processing queue has 1000+ documents waiting\",\n  \"category\": \"intelligent-document-processing\",\n  \"severity\": \"high\",\n  \"status\": \"open\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Intelligent Document Processing service"
+      },
+      "response": []
+    },
+    {
+      "name": "Create Issue - Analytics",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Analytics Dashboard Refresh Delays\",\n  \"description\": \"Real-time dashboards showing stale data (5+ minutes old)\",\n  \"category\": \"analytics\",\n  \"severity\": \"medium\",\n  \"status\": \"resolved\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Create a new issue for the Analytics service"
+      },
+      "response": []
+    },
+    {
+      "name": "Delete All Issues",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/issues",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "issues"]
+        },
+        "description": "Clear all issues from the system (useful for testing)"
+      },
+      "response": []
+    }
+  ]
+}
+
