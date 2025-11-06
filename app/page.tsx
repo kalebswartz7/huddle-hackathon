@@ -219,21 +219,21 @@ export default function Home() {
 
   const categories = [
     'all',
+    'analytics',
+    'answer-engine',
+    'articles',
+    'automations',
+    'capacitydb',
     'concierge',
+    'crm',
+    'dev-platform',
+    'helpdesk',
+    'intelligent-document-processing',
+    'knowledge-base',
+    'livechat',
     'sms',
     'voice',
-    'helpdesk',
-    'livechat',
-    'crm',
-    'knowledge-base',
-    'articles',
-    'answer-engine',
-    'dev-platform',
-    'capacitydb',
-    'automations',
-    'workflows',
-    'intelligent-document-processing',
-    'analytics'
+    'workflows'
   ];
 
   return (
